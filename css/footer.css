@@ -2,6 +2,15 @@
   background-color: #2e2f42;
 }
 
+.footer-container {
+  width: 1440px;
+  height: 312px;
+  padding: 100px 141px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
 .footer-logo {
   font-weight: 700;
   font-size: 18px;
@@ -12,7 +21,7 @@
 }
 
 .footer-logo-part {
-  color: #F4F4FD;
+  color: #f4f4fd;
 }
 
 .footer-subtitle {
@@ -20,5 +29,6 @@
   font-size: 16px;
   line-height: 1.5;
   letter-spacing: 0.02em;
-  color: #F4F4FD;
+  color: #f4f4fd;
+  max-width: 264px;
 }

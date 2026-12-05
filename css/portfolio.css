@@ -1,3 +1,9 @@
+.portfolio-container {
+  display: flex;
+  flex-direction: column;
+  gap: 72px;
+}
+
 .portfolio-title {
   font-weight: 700;
   font-size: 36px;
@@ -5,6 +11,28 @@
   letter-spacing: 0.02em;
   text-align: center;
   color: #2e2f42;
+}
+
+.portfolio-list {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+  align-items: center;
+}
+
+.portfolio-list-container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 32px 16px;
+  border-bottom: 1px solid #e7e9fc;
+  border-left: 1px solid #e7e9fc;
+  border-right: 1px solid #e7e9fc;
+  padding: 32px 16px;
+  width: 360px;
+  height: 120px;
 }
 
 .portfolio-list-title {

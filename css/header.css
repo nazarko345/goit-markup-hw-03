@@ -1,3 +1,10 @@
+.header-container {
+  align-items: center;
+  padding: 24px 141px;
+  display: flex;
+  flex-direction: row;
+}
+
 .header-logo {
   font-weight: 700;
   font-size: 18px;
@@ -5,10 +12,18 @@
   letter-spacing: 0.03em;
   text-transform: uppercase;
   color: #4d5ae5;
+  margin-right: 76px;
 }
 
 .header-logo-part {
   color: #2e2f42;
+}
+
+.header-nav-list {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 40px;
 }
 
 .header-list-link {
@@ -25,6 +40,13 @@
   line-height: 1.5;
   letter-spacing: 0.02em;
   color: #434455;
+}
+
+.header-adress-list {
+  margin-left: 340px;
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
 }
 
 .header-adress {

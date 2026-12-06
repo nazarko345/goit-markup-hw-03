@@ -19,8 +19,9 @@ a {
 }
 
 .container {
-  padding: 120px 141px;
-  /* margin: 0 auto; */
+  padding: 0 15px;
+  max-width: 1158px;
+  margin: 0 auto;
 }
 
 .sr-only {

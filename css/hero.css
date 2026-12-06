@@ -1,9 +1,9 @@
 .hero-section {
   background-color: #2e2f42;
+  padding: 188px 0;
 }
 
 .hero-container {
-  padding: 188px 141px;
   display: flex;
   flex-direction: column;
   gap: 48px;
@@ -24,9 +24,6 @@
 .hero-button {
   border-radius: 4px;
   padding: 16px 32px;
-  width: 169px;
-  height: 56px;
-  max-width: 169px;
   box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
   background-color: #4d5ae5;
   border-style: none;

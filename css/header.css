@@ -1,8 +1,18 @@
+.header-section {
+  border-bottom: 1px solid #e7e9fc;
+}
+
 .header-container {
   align-items: center;
-  padding: 24px 141px;
   display: flex;
   flex-direction: row;
+}
+
+.header-list-link,
+.header-adress-link {
+  display: block;
+  padding-top: 24px;
+  padding-bottom: 24px;
 }
 
 .header-logo {

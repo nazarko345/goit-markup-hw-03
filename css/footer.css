@@ -1,11 +1,9 @@
 .footer-section {
   background-color: #2e2f42;
+  padding: 100px 0;
 }
 
 .footer-container {
-  width: 1440px;
-  height: 312px;
-  padding: 100px 141px;
   display: flex;
   flex-direction: column;
   gap: 16px;

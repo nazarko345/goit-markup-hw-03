@@ -1,5 +1,6 @@
 .team-section {
   background-color: #f4f4fd;
+  padding: 120px 0;
 }
 
 .team-container {
@@ -27,6 +28,12 @@
 
 .team-item {
   background-color: #ffffff;
+  border-radius: 0 0 4px 4px;
+  overflow: hidden;
+}
+
+.team-item img {
+  display: block;
 }
 
 .team-item-container {
